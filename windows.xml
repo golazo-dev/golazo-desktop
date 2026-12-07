@@ -5,6 +5,14 @@
     <link>https://golazometrics.com/scarica</link>
     <language>it</language>
     <item>
+      <title>Golazo per Windows 2.2.0</title>
+      <pubDate>Mon, 07 Dec 2026 11:47:13 GMT</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Momenti: segna un&#x27;azione della partita, regola inizio e fine, tagga i compagni; chi è taggato riceve un avviso.</li><li>«Scarica unite»: più momenti in un solo video.</li><li>Link della partita da mandare anche a chi non è nella squadra.</li><li>I video delle partite restano sul computer: si riaprono prima e anche senza rete.</li><li>Con la VPN accesa l&#x27;app non dice più «Sei senza Wi-Fi».</li><li>Nuova versione dell&#x27;accordo, con l&#x27;approvazione specifica delle clausole al primo acquisto.</li><li>Piccole correzioni.</li></ul>]]></description>
+      <enclosure url="https://github.com/golazo-dev/golazo-desktop/releases/download/windows-2.2.0/Golazo-Setup-2.2.0.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" sparkle:edSignature="E8zLVjiVjcWAsmEag9nSGt7Le14JtVOQhbRPU4SvTIGXALg6dnbi5QadPtaFH+CVYqhhQa1LJY2/2PitQaY6BQ==" length="15405519" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Golazo per Windows 2.1.0</title>
       <pubDate>Wed, 25 Nov 2026 16:21:24 GMT</pubDate>
       <sparkle:version>19</sparkle:version>
