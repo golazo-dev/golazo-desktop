@@ -5,6 +5,14 @@
     <link>https://golazometrics.com/scarica</link>
     <language>it</language>
     <item>
+      <title>Golazo per Windows 2.3.0</title>
+      <pubDate>Thu, 24 Dec 2026 08:44:17 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Durata della partita: per tornei e partite più corte si caricano solo i video che servono.</li><li>«Condividi partita» sotto il video.</li><li>«I miei highlights» divisi per partita, con i momenti.</li><li>Accorcia partita: togli i video di troppo all&#x27;inizio e alla fine per liberare spazio.</li><li>Video raddrizzato quando la telecamera è inclinata.</li><li>Piccole correzioni.</li></ul>]]></description>
+      <enclosure url="https://github.com/golazo-dev/golazo-desktop/releases/download/windows-2.3.0/Golazo-Setup-2.3.0.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" sparkle:edSignature="9s6M3cOTNldTYRljFNOjqq+r756noai25xz3Wc/TyI6/QJqXksXLqjPfozalFy/1/l3R7CdklbhjzkoC0xZ7Ag==" length="15448878" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Golazo per Windows 2.2.0</title>
       <pubDate>Mon, 07 Dec 2026 11:47:13 GMT</pubDate>
       <sparkle:version>24</sparkle:version>
